@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 };
 
 const socialLinks = [
-  { href: portfolio.github, icon: GitBranch, label: "GitHub", handle: "@alexjohnson" },
-  { href: portfolio.linkedin, icon: Link2, label: "LinkedIn", handle: "in/alexjohnson" },
-  { href: portfolio.twitter, icon: X, label: "Twitter / X", handle: "@alexjohnson" },
+  { href: portfolio.github, icon: GitBranch, label: "GitHub", handle: "https://github.com/SHYIE00" },
+  { href: portfolio.linkedin, icon: Link2, label: "LinkedIn", handle: "https://www.linkedin.com/in/john-carlo-q-suansing-60a33b397/" },
+  { href: portfolio.twitter, icon: X, label: "Twitter / X", handle: "https://twitter.com/SHY0_0" },
   { href: `mailto:${portfolio.email}`, icon: Mail, label: "Email", handle: portfolio.email },
 ];
 

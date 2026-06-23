@@ -103,7 +103,7 @@ export function Hero() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="/contact">
+              <Link href="/Suansing_Resume.pdf" target="_blank" rel="noreferrer">
                 <Download className="h-4 w-4" />
                 Download CV
               </Link>
